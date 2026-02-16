@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+config.json
+*.exe
+*.exe.bak
+*.ts
+*.mp4
+*.mkv
+*.m4a
+*.m4s
+*.vtt
+*.srt
+Logs/
+index_*/
+build_output/
+N_m3u8DL-RE/
